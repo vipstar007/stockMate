@@ -1,0 +1,4 @@
+<resources>
+    <!-- Base Material3 theme — Compose overrides colors via StockMateTheme -->
+    <style name="Theme.StockMate" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
